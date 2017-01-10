@@ -10,7 +10,7 @@ Add the class `CfgGradBuymenu` to your `description.ext`, then add any of these 
 | canTakeFromSurrenderedDefault | 1                 | (1/0) Can everyone take money from surrendered players by default?   | 
 | startMoney                    | 0                 | (Number) Amount of money that everyone starts with.                  | 
 | startBankBalance              | 0                 | (Number) Amount of money in bank account that everyone starts with.  | 
-| atmObjects[]                  | {"Land_Atm_01_F"} | (Array) Classnames of all objects that can be used as ATMs.          | 
+| atmObjects[]                  | {"Land_Atm_01_F","Land_Atm_02_F"} | (Array) Classnames of all objects that can be used as ATMs.          | 
 
 ## Example
 
