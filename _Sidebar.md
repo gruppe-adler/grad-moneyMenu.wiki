@@ -4,3 +4,4 @@ GRAD Money Menu
 ===============
 
 * [[Home]]
+* [[Installation]]
