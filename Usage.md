@@ -17,6 +17,10 @@ Depending on settings, you can take money from surrendered, captive and dead pla
 
 ![](http://i.imgur.com/6XhhFuS.jpg)
 
+## Storing money
+On an object that has been [set as a money storage](setStorage) use ACE interaction and select either *Store money* or *Take money*. The title in the dialog will tell you if the storage is secured or unsecured (i.e. only you or everyone can access it). Input the desired amount you want to store or take and hit *OK*.
+
+![](http://i.imgur.com/4wR6ZX5.jpg)
 
 ## Before you go
 That's all you will need most of the time. However if you need more control for your mission, there are a number of functions that allow you to fine tune the system.
