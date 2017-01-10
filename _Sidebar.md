@@ -11,6 +11,7 @@ GRAD Money Menu
 ### [[Functions]]
 * [[addFunds]]
 * [[setCanGive]]
+* [[setCanSendDirectly]]
 * [[setCanTakeFromDead]]
 * [[setCanTakeFromSurrendered]]
 * [[setStorage]]
