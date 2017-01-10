@@ -9,3 +9,9 @@ GRAD Money Menu
 * [[Usage]]
 
 ### [[Functions]]
+* [[addFunds]]
+* [[setCanGive]]
+* [[setCanTakeFromDead]]
+* [[setCanTakeFromSurrendered]]
+* [[setStorage]]
+* [[setTransferToSides]]
