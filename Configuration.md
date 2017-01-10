@@ -1,6 +1,6 @@
 You can configure this module in your `description.ext`. This is entirely optional however, since every setting has a default value.
 
-Add the class `CfgGradBuymenu` to your `description.ext`, then add any of these attributes to configure the module:
+Add the class `CfgGradMoneymenu` to your `description.ext`, then add any of these attributes to configure the module:
 
 | Attribute                     | Default value     | Explanation                                                          | 
 |-------------------------------|-------------------|----------------------------------------------------------------------| 
@@ -15,7 +15,7 @@ Add the class `CfgGradBuymenu` to your `description.ext`, then add any of these 
 ## Example
 
 ```sqf
-class CfgGradBuymenu {
+class CfgGradMoneymenu {
     canGiveDefault = 1;                                                    
     canTransferToSidesDefault[] = {"east","west","independent","civilian"};
     canTakeFromDeadDefault = 1;                                            
