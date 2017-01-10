@@ -8,9 +8,14 @@ To check the money you have on your bank account, go to an ATM, use ACE interact
 ![](http://i.imgur.com/D7Mp9tR.jpg)
 
 ## Giving money
-To give money to a player, interact with him using ACE interaction and select *Give money*. A dialog will open giving you information about the recipients name and the money in your wallet. Type the desired amount you want to give the player into the *Amount* box, then hit *OK*. If the input amount is higher than what you have, the amount that you have is used instead. The amount will be rounded to a whole number.
+To give money to a player, interact with him using ACE interaction and select *Give money*. Type the desired amount you want to give the player into the *Amount* box, then hit *OK*. If the input amount is higher than what you have, the amount that you have is used instead. The amount will be rounded to a whole number. The recipient will see a hint telling him how much you gave him.
 
 ![](http://i.imgur.com/IEec1pW.jpg)
+
+## Taking money
+Depending on settings, you can take money from surrendered, captive and dead players. With ACE interaction select *Take money*. Input the amount you want to take and hit *OK*.
+
+![](http://i.imgur.com/6XhhFuS.jpg)
 
 
 ## Before you go
