@@ -25,3 +25,9 @@ class CfgGradBuymenu {
     atmObjects[] = {"Land_Atm_01_F"};                                      
 };
 ```
+
+
+## Next page
+Alright, configuration complete. Let's take a look at the functions we have at our disposal.
+
+[![](http://i.imgur.com/G0ZmvsF.png)](Functions)
