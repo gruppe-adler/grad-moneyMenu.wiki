@@ -8,5 +8,4 @@ GRAD Money Menu
 * [[Configuration]]
 * [[Usage]]
 
-
-* ### [[Functions]]
+### [[Functions]]
