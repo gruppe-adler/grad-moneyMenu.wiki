@@ -19,8 +19,7 @@ class CfgFunctions {
 _for details about what npm is and how to use it, look it up on [npmjs.com](https://www.npmjs.com/)_
 
 1. Install package `grad-moneymenu` : `npm install --save grad-moneymenu`
-2. Prepend your mission's `description.ext` with ``
-3. Add the following lines of code to the `description.ext`:
+2. Add the following lines of code to the `description.ext`:
 
 ```sqf
 #define MODULES_DIRECTORY node_modules
