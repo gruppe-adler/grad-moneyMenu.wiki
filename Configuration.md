@@ -28,6 +28,6 @@ class CfgGradBuymenu {
 
 
 ## Next page
-Alright, configuration complete. Let's take a look at the functions we have at our disposal.
+Alright, configuration complete. Let's take a look at how to actually use it.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](Functions)
+[![](http://i.imgur.com/G0ZmvsF.png)](Usage)
