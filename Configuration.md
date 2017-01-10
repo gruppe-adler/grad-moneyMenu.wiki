@@ -1,0 +1,27 @@
+You can configure this module in your `description.ext`. This is entirely optional however, since every setting has a default value.
+
+Add the class `CfgGradBuymenu` to your `description.ext`, then add any of these attributes to configure the module:
+
+| Attribute                     | Default value     | Explanation                                                          | 
+|-------------------------------|-------------------|----------------------------------------------------------------------| 
+| canGiveDefault                | 1                 | (1/0) Can everyone give money to other players by default?           | 
+| canTransferToSidesDefault[]   | {}                | (Array) The sides (additionally to own side) that everyone can do bank transfers to by default. | 
+| canTakeFromDeadDefault        | 1                 | (1/0) Can everyone take money from dead players by default?          | 
+| canTakeFromSurrenderedDefault | 1                 | (1/0) Can everyone take money from surrendered players by default?   | 
+| startMoney                    | 0                 | (Number) Amount of money that everyone starts with.                  | 
+| startBankBalance              | 0                 | (Number) Amount of money in bank account that everyone starts with.  | 
+| atmObjects[]                  | {"Land_Atm_01_F"} | (Array) Classnames of all objects that can be used as ATMs.          | 
+
+## Example
+
+```sqf
+class CfgGradBuymenu {
+    canGiveDefault = 1;                                                    
+    canTransferToSidesDefault[] = {"east","west","independent","civilian"};
+    canTakeFromDeadDefault = 1;                                            
+    canTakeFromSurrenderedDefault = 1;                                     
+    startMoney = 0;                                                        
+    startBankBalance = 0;                                                  
+    atmObjects[] = {"Land_Atm_01_F"};                                      
+};
+```
