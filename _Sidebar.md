@@ -6,3 +6,4 @@ GRAD Money Menu
 * [[Home]]
 * [[Installation]]
 * [[Configuration]]
+* [[Functions]]
