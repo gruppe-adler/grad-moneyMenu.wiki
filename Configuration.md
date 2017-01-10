@@ -19,7 +19,8 @@ Add the class `CfgGradMoneymenu` to your `description.ext`, then add any of thes
 class CfgGradMoneymenu {
     canGiveDefault = 1;                                                    
     canTransferToSidesDefault[] = {"east","west","independent","civilian"};
-    canTakeFromDeadDefault = 1;                                            
+    canTakeFromDeadDefault = 1;        
+    canSendDirectlyDefault = 0;                                    
     canTakeFromSurrenderedDefault = 1;                                     
     startMoney = 0;                                                        
     startBankBalance = 0;                                                  
