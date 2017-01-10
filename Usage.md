@@ -22,6 +22,13 @@ On an object that has been [set as a money storage](setStorage) use ACE interact
 
 ![](http://i.imgur.com/4wR6ZX5.jpg)
 
+## Bank account
+You have access to your bank account on ATMs. Use ACE interaction and select *Check account* to see how much you have on your account. *Deposit money* to put money into your account and *Withdraw money* to take money out of your account. *Transfer money* to send money from your account to the account of another player. 
+
+When transferring money, input the amount to send and select the recipient from the drop down menu. The recipient will *not* get a hint, but will have to check his account on an ATM to see the receipt.
+
+![](http://i.imgur.com/3TClW5v.jpg)
+
 ## Before you go
 That's all you will need most of the time. However if you need more control for your mission, there are a number of functions that allow you to fine tune the system.
 
