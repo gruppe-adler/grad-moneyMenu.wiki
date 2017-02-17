@@ -5,6 +5,7 @@ Add the class `CfgGradMoneymenu` to your `description.ext`, then add any of thes
 | Attribute                     | Default value     | Explanation                                                          | 
 |-------------------------------|-------------------|----------------------------------------------------------------------| 
 | canGiveDefault                | 1                 | (1/0) Can everyone give money to other players by default?           | 
+| canGiveToAI                   | 0                 | (1/0) Can players give money to AI? |
 | canTransferToSidesDefault[]   | {}                | (Array) The sides (additionally to own side) that everyone can do bank transfers to by default. | 
 | canTakeFromDeadDefault        | 1                 | (1/0) Can everyone take money from dead players by default?          | 
 | canSendDirectlyDefault        | 0                 | (1/0) Can everyone send money directly to other players' wallets without an ATM by default?
