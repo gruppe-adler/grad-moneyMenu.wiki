@@ -1,5 +1,5 @@
 ## grad_moneymenu_fnc_setStorage
-Makes an object a money storage. Effect is global. Players will be able to store money in and take money from this object.
+Makes an object a money storage. Effect is local. Players will be able to store money in and take money from this object.
 
 ## Syntax
 `[unit, owner] call grad_moneymenu_fnc_setStorage`
