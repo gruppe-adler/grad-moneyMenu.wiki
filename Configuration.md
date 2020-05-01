@@ -12,6 +12,7 @@ Add the class `CfgGradMoneymenu` to your `description.ext`, then add any of thes
 | canTakeFromSurrenderedDefault | 1                 | (1/0) Can everyone take money from surrendered players by default?   | 
 | startMoney                    | 0                 | (Number) Amount of money that everyone starts with.                  | 
 | startBankBalance              | 0                 | (Number) Amount of money in bank account that everyone starts with.  | 
+| playersLoseMoneyOnDeath = 1;  | 1                 | (1/0) If disabled, players will keep their money across respawns and no money can be taken from player corpses. |
 | atmObjects[]                  | {"Land_Atm_01_F", "Land_Atm_02_F"} | (Array) Classnames of all objects that can be used as ATMs.          | 
 
 ## Example
@@ -25,6 +26,7 @@ class CfgGradMoneymenu {
     canTakeFromSurrenderedDefault = 1;                                     
     startMoney = 0;                                                        
     startBankBalance = 0;                                                  
+    playersLoseMoneyOnDeath = 1;
     atmObjects[] = {"Land_Atm_01_F"};                                      
 };
 ```
