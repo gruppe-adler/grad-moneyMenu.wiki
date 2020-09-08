@@ -11,4 +11,5 @@ setBankAccount: Bool - Optional (default: false). Use `true` to set the funds of
 ## Example
 ```sqf
 [soldier1, 2000] call grad_moneymenu_fnc_setFunds;
+[soldier2, 1337, true] call grad_moneymenu_fnc_setFunds;
 ```
