@@ -2,10 +2,11 @@
 Sets funds of a unit. Effect is global.
 
 ## Syntax
-`[unit, amount] call grad_moneymenu_fnc_setFunds`
+`[unit, amount, setBankAccount] call grad_moneymenu_fnc_setFunds`
 
 unit: Object - The unit or storage object to set the funds of.   
-amount: Number - The amount to set the funds of the unit to.
+amount: Number - The amount to set the funds of the unit to.  
+setBankAccount: Bool - Optional (default: false). Use `true` to set the funds of the unit's bank account instead of his wallet.
 
 ## Example
 ```sqf
